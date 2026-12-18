@@ -1,0 +1,3 @@
+station_name,expected_hours,observed_hours,missing_hours,gap_runs,longest_gap_hours
+Foster Weather Station,26304,25407,897,442,104
+Oak Street Weather Station,26304,25482,822,375,104
