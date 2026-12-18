@@ -1,0 +1,16 @@
+rule,affected_values,result
+station not in release or timestamp not one UTC instant,6,rows_rejected
+air_temperature_c outside -50 to 50,0,set_missing
+wet_bulb_temperature_c outside -50 to 50,0,set_missing
+relative_humidity_pct outside 0 to 100,0,set_missing
+rain_intensity_mm_per_hour outside 0 to 300,0,set_missing
+interval_rain_mm outside 0 to 100,1,set_missing
+total_rain_mm outside 0 to 2000,0,set_missing
+"precipitation_type_code not in {0, 40, 60, 70}",0,set_missing
+wind_direction_deg outside 0 to 359,0,set_missing
+wind_speed_mps outside 0 to 75,1,set_missing
+maximum_wind_speed_mps outside 0 to 100,1,set_missing
+barometric_pressure_hpa outside 850 to 1100,0,set_missing
+solar_radiation_w_m2 outside -20 to 1500,0,set_missing
+battery_voltage_v outside 0 to 20,0,set_missing
+solar_radiation_w_m2 from -20 up to 0 set to 0,5044,set_to_zero

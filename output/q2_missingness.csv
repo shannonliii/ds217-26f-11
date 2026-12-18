@@ -1,0 +1,27 @@
+station_name,column_name,missing_count,missing_pct
+Foster Weather Station,air_temperature_c,0,0.0
+Foster Weather Station,wet_bulb_temperature_c,25407,100.0
+Foster Weather Station,relative_humidity_pct,0,0.0
+Foster Weather Station,rain_intensity_mm_per_hour,25407,100.0
+Foster Weather Station,interval_rain_mm,0,0.0
+Foster Weather Station,total_rain_mm,25407,100.0
+Foster Weather Station,precipitation_type_code,25407,100.0
+Foster Weather Station,wind_direction_deg,0,0.0
+Foster Weather Station,wind_speed_mps,0,0.0
+Foster Weather Station,maximum_wind_speed_mps,0,0.0
+Foster Weather Station,barometric_pressure_hpa,0,0.0
+Foster Weather Station,solar_radiation_w_m2,0,0.0
+Foster Weather Station,battery_voltage_v,0,0.0
+Oak Street Weather Station,air_temperature_c,0,0.0
+Oak Street Weather Station,wet_bulb_temperature_c,0,0.0
+Oak Street Weather Station,relative_humidity_pct,0,0.0
+Oak Street Weather Station,rain_intensity_mm_per_hour,0,0.0
+Oak Street Weather Station,interval_rain_mm,1,0.003924338748920807
+Oak Street Weather Station,total_rain_mm,0,0.0
+Oak Street Weather Station,precipitation_type_code,0,0.0
+Oak Street Weather Station,wind_direction_deg,0,0.0
+Oak Street Weather Station,wind_speed_mps,1,0.003924338748920807
+Oak Street Weather Station,maximum_wind_speed_mps,1,0.003924338748920807
+Oak Street Weather Station,barometric_pressure_hpa,0,0.0
+Oak Street Weather Station,solar_radiation_w_m2,0,0.0
+Oak Street Weather Station,battery_voltage_v,0,0.0
